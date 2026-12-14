@@ -5,13 +5,23 @@
 </div>
 
 <div align="center">
-  <a href="https://github.com/thaiscardosodemello">
-    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=8&theme=dracula"/>
-  </a>
-</div>
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,git" />
+### 📊 Linguagens e tecnologias
+
+<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=8&theme=dracula"/>
+
+<br/><br/>
+
+<img src="https://skillicons.dev/icons?i=java,python,fastapi,js,ts,react,git,sqlite" />
+
+<br/><br/>
+
+### ⚙️ Plataformas e certificações
+
+<img src="https://img.shields.io/badge/Pega-Platform-005A9C?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Pega-Certified_System_Architect-2E8B57?style=for-the-badge" />
+<img src="https://img.shields.io/badge/REST-APIs-6A5ACD?style=for-the-badge" />
+
 </div>
 
 ---
@@ -77,11 +87,6 @@ Tenho interesse especial em:
 - Persistência e modelagem de dados.
 - Automação e Inteligência Artificial aplicada a soluções corporativas.
 
----
-
-## 🎯 Objetivo
-
-Continuar evoluindo como desenvolvedora de software, ampliando minha atuação em backend, arquitetura de aplicações, integração de sistemas e desenvolvimento de soluções inteligentes.
 
 ---
 
