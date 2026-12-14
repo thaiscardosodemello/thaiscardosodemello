@@ -1,26 +1,16 @@
-
-<div align="center">
-  <h1>Olá! 👋</h1>
-  <h3>Sou Thais, Desenvolvedora de Software e Pega Certified System Architect (CSA)</h3>
-</div>
-
 <div align="center">
 
-### 📊 Linguagens e tecnologias
+<h1>Thais Cardoso de Mello</h1>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=8&theme=dracula"/>
+**Desenvolvedora de Software · Pega Certified System Architect (CSA)**
 
-<br/><br/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&pause=1200&color=A78BFA&center=true&vCenter=true&width=600&lines=Hiperautoma%C3%A7%C3%A3o+%7C+Pega+Platform;Backend+%7C+Python+%26+FastAPI;IA+Generativa+%7C+RAG+%26+LLMs;Estudando+Java+e+Arquitetura+de+Software" />
 
-<img src="https://skillicons.dev/icons?i=java,python,js,ts,react,git,sqlite" />
+<br/>
 
-<br/><br/>
-
-### ⚙️ Plataformas e certificações
-
-<img src="https://img.shields.io/badge/Pega-Platform-005A9C?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Pega-Certified_System_Architect-2E8B57?style=for-the-badge" />
-<img src="https://img.shields.io/badge/REST-APIs-6A5ACD?style=for-the-badge" />
+<a href="https://www.linkedin.com/in/thais-cardoso-de-mello" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white" />
+</a>
 
 </div>
 
@@ -28,72 +18,107 @@
 
 ## 💻 Sobre mim
 
-Sou desenvolvedora de software com experiência no desenvolvimento de soluções corporativas, hiperautomação e integração entre sistemas.
+Sou desenvolvedora de software com experiência em **soluções corporativas, hiperautomação e integração entre sistemas**.
 
-Atuo com Pega Platform (CSA), modelagem de processos, organização de regras de negócio e APIs REST. Também tenho experiência prática com Python e desenvolvimento de soluções utilizando Inteligência Artificial Generativa.
+- 🔧 Atuo com **Pega Platform (CSA)**, modelagem de processos, regras de negócio e APIs REST.
+- 🐍 Tenho experiência prática com **Python** e soluções de **IA Generativa**.
+- 📚 Atualmente aprofundando **Java, arquitetura de aplicações e backend**.
 
-Atualmente, estou aprofundando meus conhecimentos em Engenharia de Software, Java, arquitetura de aplicações e desenvolvimento backend.
+---
 
-### 🛠️ Áreas de atuação e tecnologias
+## 🛠️ Tecnologias
 
-- **Hiperautomação:** Pega Platform, BPM e modelagem de processos.
-- **Backend e integração:** APIs REST, Python, FastAPI e SQL.
-- **Inteligência Artificial:** IA generativa, RAG e integração com LLMs.
-- **Frontend:** React, TypeScript e JavaScript.
-- **Em aprofundamento:** Java e arquitetura de software.
+<div align="center">
+
+![Java](https://img.shields.io/badge/Java-5B21B6?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-5B21B6?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-5B21B6?style=for-the-badge&logo=javascript&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-5B21B6?style=for-the-badge&logo=typescript&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-5B21B6?style=for-the-badge&logo=postgresql&logoColor=white)
+
+![React](https://img.shields.io/badge/React-7C3AED?style=for-the-badge&logo=react&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-7C3AED?style=for-the-badge&logo=fastapi&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-7C3AED?style=for-the-badge&logo=sqlite&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-7C3AED?style=for-the-badge&logo=qt&logoColor=white)
+![Git](https://img.shields.io/badge/Git-7C3AED?style=for-the-badge&logo=git&logoColor=white)
+
+![Pega](https://img.shields.io/badge/Pega_Platform-8B5CF6?style=for-the-badge)
+![CSA](https://img.shields.io/badge/Pega_Certified_System_Architect-8B5CF6?style=for-the-badge)
+![REST](https://img.shields.io/badge/REST_APIs-8B5CF6?style=for-the-badge)
+
+</div>
+
+### 🎯 Áreas de atuação
+
+| Área | Tecnologias |
+|------|-------------|
+| **Hiperautomação** | Pega Platform, BPM, modelagem de processos |
+| **Backend e integração** | APIs REST, Python, FastAPI, SQL |
+| **Inteligência Artificial** | IA generativa, RAG, integração com LLMs |
+| **Frontend** | React, TypeScript, JavaScript |
+| **Em aprofundamento** | Java, arquitetura de software |
 
 ---
 
 ## 🚀 Projetos em destaque
 
-### 🔹 Markin.AI
+<table>
+  <tr>
+    <td width="50%" valign="top">
 
-Solução de Inteligência Artificial Generativa aplicada ao contexto corporativo, reconhecida com o 3º lugar em um desafio interno de inovação.
+### 🤖 Markin.AI
+🏆 *3º lugar em desafio interno de inovação*
 
-- Arquitetura com frontend e backend integrados.
-- Implementação de RAG com FastAPI.
-- Integração com modelos de linguagem (LLMs).
-- Aplicação de IA para consulta de informações e automação de processos.
+Solução de IA Generativa aplicada ao contexto corporativo.
 
-**Repositórios:**
+- Frontend e backend integrados
+- RAG com FastAPI
+- Integração com LLMs
+- IA para consulta de informações e automação de processos
 
-- [Frontend — React e TypeScript](https://github.com/lcsvinhas/Markin.AI-frontend)
-- [Backend — Python e FastAPI](https://github.com/lcsvinhas/Markin.AI-backend)
+![React](https://img.shields.io/badge/React-7C3AED?style=flat-square&logo=react&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-7C3AED?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
+
+[🔗 Frontend](https://github.com/lcsvinhas/Markin.AI-frontend) • [🔗 Backend](https://github.com/lcsvinhas/Markin.AI-backend)
+
+    </td>
+    <td width="50%" valign="top">
+
+### 🏦 Sistema de Contas Bancárias
+🖥️ *Aplicação desktop*
+
+Cadastro e gerenciamento de contas bancárias.
+
+- Interface com PySide6 (Qt)
+- Persistência com SQLite
+- Regras de negócio implementadas
+- Organização da aplicação e dos dados
+
+![Python](https://img.shields.io/badge/Python-7C3AED?style=flat-square&logo=python&logoColor=white)
+![PySide6](https://img.shields.io/badge/PySide6-7C3AED?style=flat-square&logo=qt&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-7C3AED?style=flat-square&logo=sqlite&logoColor=white)
+
+[🔗 Ver repositório](https://github.com/thaiscardosodemello/sistema-contas-publicas)
+
+    </td>
+  </tr>
+</table>
 
 ---
 
-### 🔹 Sistema de Contas Bancárias
+<div align="center">
 
-Aplicação desktop desenvolvida para cadastro e gerenciamento de contas bancárias.
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=thaiscardosodemello&show_icons=true&hide_border=true&count_private=true&bg_color=1E1A2E&title_color=C4B5FD&text_color=E9E1FF&icon_color=A78BFA" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=6&hide=Portugol&hide_border=true&bg_color=1E1A2E&title_color=C4B5FD&text_color=E9E1FF" />
 
-- Python e PySide6 (Qt).
-- Persistência de dados com SQLite.
-- Implementação de regras de negócio.
-- Organização da aplicação e gerenciamento de dados.
-
-[Ver repositório](https://github.com/thaiscardosodemello/sistema-contas-publicas)
-
----
-
-## 📚 Estudos e desenvolvimento
-
-Utilizo este espaço para documentar projetos práticos, estudos técnicos e experimentações relacionadas à Engenharia de Software.
-
-Tenho interesse especial em:
-
-- Arquitetura de software e organização de aplicações.
-- Desenvolvimento backend e APIs.
-- Integração entre sistemas.
-- Persistência e modelagem de dados.
-- Automação e Inteligência Artificial aplicada a soluções corporativas.
-
-
----
-
-## 🔗 Contato
-
-<div align="left">
-  <a href="https://www.linkedin.com/in/thais-cardoso-de-mello" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a>
 </div>
+
+---
+
+## 📚 Estudos e interesses
+
+Este espaço documenta projetos práticos, estudos técnicos e experimentações em Engenharia de Software.
+
+`Arquitetura de software` · `Backend e APIs` · `Integração entre sistemas` · `Modelagem de dados` · `IA aplicada a soluções corporativas`
