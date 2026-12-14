@@ -62,7 +62,7 @@ Sou desenvolvedora de software com experiência em soluções corporativas, hipe
 
 ## 🚀 Projetos em destaque
 
-<table>
+<table width="100%">
   <tr>
     <td width="50%" valign="top">
 
