@@ -62,7 +62,7 @@ Sou desenvolvedora de software com experiência em soluções corporativas, hipe
 
 ## 🚀 Projetos em destaque
 
-<table width="100%">
+<table width="100%" align="center">
   <tr>
     <td width="50%" valign="top">
 
@@ -108,7 +108,7 @@ Cadastro e gerenciamento de contas bancárias.
 
 <div align="center">
 
-<img height="230" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=6&hide=Portugol&hide_border=true&bg_color=1E1A2E&title_color=C4B5FD&text_color=E9E1FF" />
+<img width="400" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=6&hide=Portugol&hide_border=true&bg_color=1E1A2E&title_color=C4B5FD&text_color=E9E1FF" />
 
 </div>
 
