@@ -1,7 +1,7 @@
 
 <div align="center">
   <h1>Olá! 👋</h1>
-  <h3>Sou Thais, Desenvolvedora de Software | Pega Certified System Architect (CSA)</h3>
+  <h3>Sou Thais, Desenvolvedora de Software e Pega Certified System Architect (CSA)</h3>
 </div>
 
 <div align="center">
