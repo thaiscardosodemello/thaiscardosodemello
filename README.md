@@ -12,7 +12,7 @@
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=java,python,fastapi,js,ts,react,git,sqlite" />
+<img src="https://skillicons.dev/icons?i=java,python,js,ts,react,git,sqlite" />
 
 <br/><br/>
 
