@@ -18,10 +18,10 @@
 
 ## 💻 Sobre mim
 
-Sou desenvolvedora de software com experiência em **soluções corporativas, hiperautomação e integração entre sistemas**.
+Sou desenvolvedora de software com experiência em soluções corporativas, hiperautomação e integração entre sistemas.
 
 - 🔧 Atuo com **Pega Platform (CSA)**, modelagem de processos, regras de negócio e APIs REST.
-- 🐍 Tenho experiência prática com **Python** e soluções de **IA Generativa**.
+- 🐍 Tenho experiência com **Python** e soluções de **IA Generativa**.
 - 📚 Atualmente aprofundando **Java, arquitetura de aplicações e backend**.
 
 ---
@@ -82,7 +82,6 @@ Solução de IA Generativa aplicada ao contexto corporativo.
 ![FastAPI](https://img.shields.io/badge/FastAPI-7C3AED?style=flat-square&logo=fastapi&logoColor=white)
 
 [🔗 Frontend](https://github.com/lcsvinhas/Markin.AI-frontend) • [🔗 Backend](https://github.com/lcsvinhas/Markin.AI-backend)
-
     </td>
     <td width="50%" valign="top">
 
@@ -101,7 +100,6 @@ Cadastro e gerenciamento de contas bancárias.
 ![SQLite](https://img.shields.io/badge/SQLite-7C3AED?style=flat-square&logo=sqlite&logoColor=white)
 
 [🔗 Ver repositório](https://github.com/thaiscardosodemello/sistema-contas-publicas)
-
     </td>
   </tr>
 </table>
@@ -110,8 +108,7 @@ Cadastro e gerenciamento de contas bancárias.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=thaiscardosodemello&show_icons=true&hide_border=true&count_private=true&bg_color=1E1A2E&title_color=C4B5FD&text_color=E9E1FF&icon_color=A78BFA" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=6&hide=Portugol&hide_border=true&bg_color=1E1A2E&title_color=C4B5FD&text_color=E9E1FF" />
+<img height="230" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=6&hide=Portugol&hide_border=true&bg_color=1E1A2E&title_color=C4B5FD&text_color=E9E1FF" />
 
 </div>
 
