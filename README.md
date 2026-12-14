@@ -1,62 +1,87 @@
+
 <div align="center">
   <h1>Olá! 👋</h1>
-  <h3>Sou a Thais, desenvolvedora de software com foco em backend</h3>
+  <h3>Sou Thais, Desenvolvedora de Software | Pega Certified System Architect (CSA)</h3>
 </div>
 
 <div align="center">
   <a href="https://github.com/thaiscardosodemello">
-
- <img height="290em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=16&theme=dracula"/>
+    <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=8&theme=dracula"/>
+  </a>
 </div>
-<div align="center"><img src="https://skillicons.dev/icons?i=java,python,js,ts,react,git" /></div>
 
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,git" />
+</div>
 
 ---
 
 ## 💻 Sobre mim
 
-Desenvolvedora de software com foco em backend (Java, APIs REST e integração entre sistemas).  
-Experiência prática com aplicações web, além de atuação com soluções baseadas em IA.
+Sou desenvolvedora de software com experiência no desenvolvimento de soluções corporativas, hiperautomação e integração entre sistemas.
 
-Atualmente trabalho com:
-- Java (em evolução)
-- APIs REST e integração entre sistemas
-- Pega Systems (CSA)
-- React e TypeScript
+Atuo com Pega Platform (CSA), modelagem de processos, organização de regras de negócio e APIs REST. Também tenho experiência prática com Python e desenvolvimento de soluções utilizando Inteligência Artificial Generativa.
+
+Atualmente, estou aprofundando meus conhecimentos em Engenharia de Software, Java, arquitetura de aplicações e desenvolvimento backend.
+
+### 🛠️ Áreas de atuação e tecnologias
+
+- **Hiperautomação:** Pega Platform, BPM e modelagem de processos.
+- **Backend e integração:** APIs REST, Python, FastAPI e SQL.
+- **Inteligência Artificial:** IA generativa, RAG e integração com LLMs.
+- **Frontend:** React, TypeScript e JavaScript.
+- **Em aprofundamento:** Java e arquitetura de software.
 
 ---
 
 ## 🚀 Projetos em destaque
 
 ### 🔹 Markin.AI
-Solução com IA aplicada ao contexto corporativo (3º lugar em desafio interno)
 
-- RAG com FastAPI  
-- Integração frontend + backend  
-- Uso de IA para automação de processos  
+Solução de Inteligência Artificial Generativa aplicada ao contexto corporativo, reconhecida com o 3º lugar em um desafio interno de inovação.
 
-👉 Frontend:  
-https://github.com/lcsvinhas/Markin.AI-frontend  
+- Arquitetura com frontend e backend integrados.
+- Implementação de RAG com FastAPI.
+- Integração com modelos de linguagem (LLMs).
+- Aplicação de IA para consulta de informações e automação de processos.
 
-👉 Backend:  
-https://github.com/lcsvinhas/Markin.AI-backend  
+**Repositórios:**
+
+- [Frontend — React e TypeScript](https://github.com/lcsvinhas/Markin.AI-frontend)
+- [Backend — Python e FastAPI](https://github.com/lcsvinhas/Markin.AI-backend)
 
 ---
 
 ### 🔹 Sistema de Contas Bancárias
 
-- Python + PySide6 (Qt)  
-- Persistência com SQLite  
-- Regras de negócio estruturadas  
+Aplicação desktop desenvolvida para cadastro e gerenciamento de contas bancárias.
 
-👉 Projeto:  
-https://github.com/thaiscardosodemello/sistema-contas-publicas  
+- Python e PySide6 (Qt).
+- Persistência de dados com SQLite.
+- Implementação de regras de negócio.
+- Organização da aplicação e gerenciamento de dados.
+
+[Ver repositório](https://github.com/thaiscardosodemello/sistema-contas-publicas)
 
 ---
 
-## 📌 Objetivo
+## 📚 Estudos e desenvolvimento
 
-Evoluir como desenvolvedora backend, com foco em arquitetura de software, APIs e sistemas escaláveis.
+Utilizo este espaço para documentar projetos práticos, estudos técnicos e experimentações relacionadas à Engenharia de Software.
+
+Tenho interesse especial em:
+
+- Arquitetura de software e organização de aplicações.
+- Desenvolvimento backend e APIs.
+- Integração entre sistemas.
+- Persistência e modelagem de dados.
+- Automação e Inteligência Artificial aplicada a soluções corporativas.
+
+---
+
+## 🎯 Objetivo
+
+Continuar evoluindo como desenvolvedora de software, ampliando minha atuação em backend, arquitetura de aplicações, integração de sistemas e desenvolvimento de soluções inteligentes.
 
 ---
 
