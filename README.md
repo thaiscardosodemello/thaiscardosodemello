@@ -9,7 +9,7 @@
 ### 📊 Linguagens e tecnologias
 
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=thaiscardosodemello&layout=compact&langs_count=8&theme=dracula"/>
-
+</div>
 <br/><br/>
 
 <img src="https://skillicons.dev/icons?i=java,python,js,ts,react,git,sqlite" />
@@ -22,7 +22,7 @@
 <img src="https://img.shields.io/badge/Pega-Certified_System_Architect-2E8B57?style=for-the-badge" />
 <img src="https://img.shields.io/badge/REST-APIs-6A5ACD?style=for-the-badge" />
 
-</div>
+
 
 ---
 
